@@ -337,6 +337,33 @@
       text-transform: uppercase;
     }
 
+    /* Картинка объекта перед разделом 01 */
+
+    .object-figure {
+      margin: clamp(18px, 2.4vw, 24px) 0 0;
+      border: 1px solid rgba(110, 168, 255, .20);
+      border-left: 2px solid var(--violet);
+      background: rgba(12, 18, 36, .72);
+    }
+
+    .object-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--screen);
+    }
+
+    .object-figure figcaption {
+      padding: 10px 18px;
+      border-top: 1px solid rgba(110, 168, 255, .14);
+      color: #7d8db3;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: .62rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
     /* Блоки документа */
 
     .screen-section {
@@ -587,6 +614,42 @@
       background: linear-gradient(90deg, transparent, rgba(172, 140, 255, .8));
     }
 
+    /* Электронная подпись: блок внизу документа */
+
+    .signature--electronic {
+      margin-top: clamp(22px, 3vw, 32px);
+      padding: 16px 18px 14px;
+      border: 1px solid rgba(110, 168, 255, .28);
+      border-left: 2px solid var(--violet);
+      background: rgba(12, 18, 36, .72);
+    }
+
+    .signature--electronic .sign-line {
+      width: min(320px, 100%);
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(172, 140, 255, .85) 0 8px,
+        transparent 8px 12px
+      );
+    }
+
+    .signature-meta,
+    .signature-hash {
+      color: #8fa4cc !important;
+      font-size: .62rem !important;
+      letter-spacing: .1em !important;
+    }
+
+    .signature-stamp {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 5px 10px;
+      border: 1px dashed rgba(127, 224, 200, .55);
+      color: #96f0d9 !important;
+      font-size: .6rem !important;
+      letter-spacing: .18em !important;
+    }
+
     .screen-foot {
       display: flex;
       flex-wrap: wrap;
@@ -686,6 +749,11 @@
               <small>DSB-8509-EX / VESPER</small>
             </div>
 
+            <figure class="object-figure">
+              <img src="vesper.png" alt="Vesper — Object 8509" loading="lazy">
+              <figcaption>Object 8509 / VESPER</figcaption>
+            </figure>
+
             <!-- РАЗДЕЛ 1 -->
             <article class="screen-section">
               <div class="screen-section-head">
@@ -702,6 +770,10 @@
                   <div>
                     <dt>Имя</dt>
                     <dd>Vesper</dd>
+                  </div>
+                  <div>
+                    <dt>Позывной</dt>
+                    <dd>Ревенант</dd>
                   </div>
                   <div>
                     <dt>Модель</dt>
@@ -764,13 +836,13 @@
                     представителям S.H.I. для последующего ремонта и/или
                     тех. обслуживания.
                   </li>
+                  <li>
+                    Прикомандированные / приписанные сотрудники S.H.I.
+                    имеют право проводить техническое обслуживание
+                    и все связанные с этим действия.
+                  </li>
                 </ol>
 
-                <div class="signature">
-                  <span>Подпись</span>
-                  <strong>Svarog Heavy Industries</strong>
-                  <div class="sign-line" aria-hidden="true"></div>
-                </div>
               </div>
             </article>
 
@@ -830,6 +902,15 @@
                 </ul>
               </div>
             </article>
+
+            <div class="signature signature--electronic">
+              <span>Электронная подпись</span>
+              <strong>Svarog Heavy Industries</strong>
+              <div class="sign-line" aria-hidden="true"></div>
+              <span class="signature-meta">ЭЦП // SHI-SEC-07 // 16.11.2076 / 04:12</span>
+              <span class="signature-hash">ID: EDS-SHI-8509-2076-1116</span>
+              <span class="signature-stamp">Подписано электронно</span>
+            </div>
 
             <div class="screen-foot">
               <span>Object 8509 / DSB-8509-EX</span>
