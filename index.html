@@ -19,7 +19,6 @@
     Если изображения лежат в папке images, используйте src="images/Skill1.png" и т. д.
 
     Видео: положите MP4-файлы в ту же папку, что и этот HTML.
-    vesper.mp4        — Оперативный ролик, обложка vesper.png;
     Skill1.mp4        — Полевой ремонт, обложка Skill1.png;
     Skill2.mp4        — Усиленный прыжок, обложка Skill2.png;
     PassivSkill.mp4   — Обнаружение жизни, обложка PassivSkill.png;
@@ -243,9 +242,9 @@
 
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(300px, .8fr);
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 540px);
       align-items: center;
-      gap: clamp(35px, 7vw, 100px);
+      gap: clamp(35px, 5vw, 70px);
       padding-top: 65px;
       padding-bottom: 75px;
     }
@@ -374,19 +373,20 @@
     .portrait {
       position: relative;
       justify-self: end;
-      width: min(100%, 430px);
+      width: min(100%, 540px);
       margin: 0;
       overflow: hidden;
       border: 1px solid #57518f;
       background: #14172b;
     }
 
+    /* vesper.png (421×1059) показывается целиком, без обрезки краёв */
     .portrait img {
       display: block;
       width: 100%;
       height: auto;
-      aspect-ratio: 768 / 1365;
-      object-fit: cover;
+      aspect-ratio: 421 / 1059;
+      object-fit: contain;
       filter: saturate(.75) contrast(1.05);
     }
 
@@ -1931,47 +1931,9 @@
         </div>
       </div>
 
-      <div class="video-group" aria-labelledby="video-operative-title">
-        <div class="video-group-heading">
-          <span class="video-group-index">01 /</span>
-          <h3 id="video-operative-title">Оперативный ролик</h3>
-        </div>
-
-        <article class="video-card video-card-featured">
-          <div class="video-frame">
-            <video
-              controls
-              playsinline
-              preload="none"
-              poster="vesper.png"
-              aria-label="Оперативный ролик Vesper"
-            >
-              <source src="vesper.mp4" type="video/mp4">
-              <p>
-                Ваш браузер не поддерживает встроенное видео.
-                <a href="vesper.mp4">Открыть MP4-файл</a>.
-              </p>
-            </video>
-          </div>
-
-          <div class="video-card-info">
-            <span class="panel-label">Operational record</span>
-            <h4>VESPER // 8509-EX</h4>
-            <p class="video-note">
-              Основной видеоматериал досье. Обложка и ролик загружаются
-              из файлов, расположенных рядом с этой страницей.
-            </p>
-            <ul class="video-files" aria-label="Файлы оперативного ролика">
-              <li>vesper.png</li>
-              <li>vesper.mp4</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-
       <div class="video-group" aria-labelledby="video-skills-title">
         <div class="video-group-heading">
-          <span class="video-group-index">02 /</span>
+          <span class="video-group-index">01 /</span>
           <h3 id="video-skills-title">Демонстрация навыков</h3>
         </div>
 
