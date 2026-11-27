@@ -340,7 +340,8 @@
     /* Картинка объекта перед разделом 01 */
 
     .object-figure {
-      margin: clamp(18px, 2.4vw, 24px) 0 0;
+      width: min(480px, 100%);
+      margin: clamp(18px, 2.4vw, 24px) auto 0;
       border: 1px solid rgba(110, 168, 255, .20);
       border-left: 2px solid var(--violet);
       background: rgba(12, 18, 36, .72);
@@ -350,6 +351,9 @@
       display: block;
       width: 100%;
       height: auto;
+      max-height: 640px;
+      object-fit: contain;
+      margin: 0 auto;
       background: var(--screen);
     }
 
@@ -766,10 +770,6 @@
                   <div>
                     <dt>Производитель</dt>
                     <dd>Svarog Heavy Industries</dd>
-                  </div>
-                  <div>
-                    <dt>Имя</dt>
-                    <dd>Vesper</dd>
                   </div>
                   <div>
                     <dt>Позывной</dt>
