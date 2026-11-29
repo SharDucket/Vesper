@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090b16">
-  <meta name="description" content="Квента Vesper — экспериментальной боевой куклы Sangvis Ferri, доработанной Svarog Heavy Industries.">
+  <meta name="description" content="Квента Vesper — экспериментальной боевой куклы Svarog Heavy Industries: старый проект S.H.I., возобновлённый в 2074—2075 годах.">
   <title>VESPER — оперативное досье</title>
 
   <!--
@@ -143,11 +143,15 @@
     .brand-mark {
       display: grid;
       place-items: center;
-      width: 34px;
+      width: auto;
+      min-width: 34px;
       height: 34px;
+      padding-inline: 7px;
       border: 1px solid var(--violet);
       color: var(--violet);
-      font-size: .68rem;
+      font-size: .6rem;
+      letter-spacing: .05em;
+      white-space: nowrap;
     }
 
     .nav {
@@ -1398,7 +1402,7 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="#top" aria-label="Vesper — наверх">
-        <span class="brand-mark">SF</span>
+        <span class="brand-mark">S.H.I.</span>
         <span>VESPER</span>
       </a>
 
@@ -1425,7 +1429,7 @@
           Данные закрыты. Официальное наименование - <strong>Object 8509</strong>.
         </div>
 
-        <p class="eyebrow">Оперативное досье / Sangvis Ferri × S.H.I.</p>
+        <p class="eyebrow">Оперативное досье / Svarog Heavy Industries</p>
 
         <h1 id="hero-title">VESPER<span>.</span></h1>
 
@@ -1434,9 +1438,10 @@
         </p>
 
         <p class="hero-description">
-          Экспериментальная боевая кукла, созданная Sangvis Ferri
-          для командования малыми группами. После доработки Svarog
-          Heavy Industries проходит полевые испытания в составе URNC.
+          Экспериментальная боевая кукла Svarog Heavy Industries,
+          созданная для командования малыми группами. Старый проект
+          S.H.I., возобновлённый в 2074—2075 годах, проходит полевые
+          испытания в составе URNC.
         </p>
 
         <div class="buttons">
@@ -1451,11 +1456,11 @@
         <div class="hero-facts">
           <div>
             <strong>2062—2064</strong>
-            <small>РАЗРАБОТКА</small>
+            <small>НАЧАЛО РАЗРАБОТКИ</small>
           </div>
           <div>
-            <strong>2076</strong>
-            <small>НАПРАВЛЕНИЕ НА ELMO</small>
+            <strong>2074—2075</strong>
+            <small>ВОЗОБНОВЛЕНИЕ ПРОЕКТА</small>
           </div>
           <div>
             <strong>DUAL SMG</strong>
@@ -1478,9 +1483,8 @@
 
     <div class="ribbon">
       <div class="wrap ribbon-inner">
-        <span><b>SF</b> / SANGVIS FERRI</span>
-        <span><b>ОГАС</b> / ПРОИЗВОДНАЯ АРХИТЕКТУРА</span>
-        <span><b>S.H.I.</b> / МОДЕРНИЗАЦИЯ</span>
+        <span><b>S.H.I.</b> / Svarog HEAVY INDUSTRIES</span>
+        <span><b>2074—2075</b> / ВОЗОБНОВЛЕНИЕ ПРОЕКТА</span>
         <span><b>ELMO</b> / ПОЛЕВЫЕ ИСПЫТАНИЯ</span>
       </div>
     </div>
@@ -1515,11 +1519,11 @@
             </div>
             <div>
               <dt>Производитель</dt>
-              <dd>Sangvis Ferri, последующая доработка S.H.I.</dd>
+              <dd>Svarog Heavy Industries (S.H.I.)</dd>
             </div>
             <div>
               <dt>Разработка</dt>
-              <dd>Начало — 2062 год; окончание — 2064 год</dd>
+              <dd>Начало — 2062 год; консервация — 2064 год; возобновление — 2074—2075 годы</dd>
             </div>
             <div>
               <dt>Оружие</dt>
@@ -1527,11 +1531,11 @@
             </div>
             <div>
               <dt>Обшивка</dt>
-              <dd>SF Liquid Core Mk.III</dd>
+              <dd>S.H.I. Liquid Core Mk.III</dd>
             </div>
             <div>
               <dt>Специализация</dt>
-              <dd>Командование малыми группами и малые спецоперации</dd>
+              <dd>Командование малыми группами. Ликвидация живой силы противника</dd>
             </div>
           </dl>
         </article>
@@ -1578,7 +1582,7 @@
 
           <p>
             Нейронное облако Vesper создано на основе экспериментальной
-            версии командного ядра, производного от протокола ОГАС.
+            версии командного ядра S.H.I.
             Архитектура ядра имеет древовидную структуру: центральный
             диспетчер обрабатывает поступающую информацию, распределяет
             приоритеты и передаёт команды по отдельным функциональным
@@ -1602,10 +1606,10 @@
 
         <article class="panel">
           <span class="panel-label">02 / Protective shell</span>
-          <h3>SF Liquid Core Mk.III</h3>
+          <h3>S.H.I. Liquid Core Mk.III</h3>
 
           <p>
-            Экспериментальная защитная обшивка Sangvis Ferri.
+            Экспериментальная защитная обшивка Svarog Heavy Industries.
             Многослойный композит с вязкоупругим наполнителем
             распределяет повреждения по корпусу, позволяя сохранять
             подвижность даже после частичного разрушения брони.
@@ -1635,11 +1639,10 @@
           <h3>Технические особенности</h3>
 
           <p>
-            Vesper относится к серии экспериментальных кукол Sangvis
-            Ferri, созданных в последние годы существования компании.
-            Она разрабатывалась как элитная боевая единица уровня
-            ринглидера, однако не предназначалась для полномасштабного
-            управления армиями.
+            Vesper относится к серии экспериментальных кукол Svarog
+            Heavy Industries. Она разрабатывалась как элитная боевая
+            единица командного уровня, однако не предназначалась для
+            полномасштабного управления армиями.
           </p>
 
           <p>
@@ -1666,7 +1669,7 @@
           <div class="limit-note">
             <p>
               Несмотря на командный статус, Vesper не имеет ресурсов
-              полноценного ринглидера Sangvis Ferri. Она не может
+              полноценной командной куклы старшего звена. Она не может
               одновременно управлять крупным количеством подчинённых
               юнитов, поддерживать сложную логистику и вести масштабные
               операции. Её сильная сторона — небольшие группы, короткие
@@ -2076,32 +2079,31 @@
       <div class="timeline">
         <article class="event">
           <div>
-            <span class="event-date">2062—2064 / SANGVIS FERRI</span>
+            <span class="event-date">2062—2064 / Svarog HEAVY INDUSTRIES</span>
             <h3>Начало проекта</h3>
           </div>
 
           <div class="event-body">
             <p>
-              Vesper была создана Sangvis Ferri в 2062 году как
+              Vesper была создана Svarog Heavy Industries в 2062 году как
               экспериментальная боевая кукла класса Special Ops-type
               Operator. Проект задумывался как промежуточное звено
               между обычными боевыми единицами и полноценными
-              ринглидерами: она должна была руководить малыми группами,
-              проводить разведывательные рейды, устранять отдельные
-              цели и действовать там, где связь с основной сетью была
-              нестабильной.
+              командными куклами старшего звена: она должна была
+              руководить малыми группами, проводить разведывательные
+              рейды, устранять отдельные цели и действовать там, где
+              связь с основной сетью была нестабильной.
             </p>
 
             <p>
               В основу куклы заложили экспериментальное нейронное ядро
-              с элементами командной архитектуры, производной от ОГАС.
-              Оно позволяло анализировать тактическую обстановку,
-              распределять простые задачи между подчинёнными юнитами
-              и самостоятельно выбирать способ выполнения поставленной
-              цели. При этом Vesper сознательно не наделили полным
-              набором возможностей стандартного ринглидера: модель
-              создавалась как менее затратная и потенциально
-              воспроизводимая командная единица.
+              S.H.I. с командной архитектурой. Оно позволяло анализировать тактическую
+              обстановку, распределять простые задачи между подчинёнными
+              юнитами и самостоятельно выбирать способ выполнения
+              поставленной цели. При этом Vesper сознательно не наделили
+              полным набором возможностей стандартной командной куклы
+              старшего звена: модель создавалась как менее затратная
+              и потенциально воспроизводимая командная единица.
             </p>
 
             <p>
@@ -2122,76 +2124,80 @@
 
         <article class="event">
           <div>
-            <span class="event-date">ПОСЛЕ ЛИКВИДАЦИИ ЭЛИЗЫ</span>
-            <h3>Остановка проекта</h3>
+            <span class="event-date">2064 / КОНСЕРВАЦИЯ</span>
+            <h3>Проект отложен</h3>
           </div>
 
           <div class="event-body">
             <p>
-              Завершить работу не успели. После ликвидации Элизы
-              производственные процессы Sangvis Ferri начали разрушаться,
-              а обновление нейронного облака Vesper оборвалось на этапе
-              пересборки данных. Куклу оставили на закрытом
-              производственном объекте в неактивном состоянии. Системы
-              завода постепенно перешли в режим минимального
-              энергопотребления, а связь с инфраструктурой SF
-              окончательно исчезла.
+              Завершить работу в намеченные сроки не удалось. На финальном
+              этапе Svarog Heavy Industries пересмотрела приоритеты
+              программ и финансирование, и проект Vesper был отложен
+              в долгий ящик — официально не закрыт, но снят с активной
+              разработки. Незавершённый прототип законсервировали на
+              закрытом объекте S.H.I. в неактивном состоянии, а
+              документацию, данные испытаний и материалы по нейронному
+              ядру передали в служебный архив компании.
+            </p>
+
+            <p>
+              Системы хранения постепенно перевели в режим минимального
+              энергопотребления. Проект не получал ни доработок, ни
+              модернизации, и со временем о нём фактически забыли:
+              Vesper осталась опытным образцом, так и не введённым
+              в эксплуатацию.
             </p>
           </div>
         </article>
 
         <article class="event">
           <div>
-            <span class="event-date">КОНЕЦ 2075 / S.H.I.</span>
-            <h3>Обнаружение и доработка</h3>
+            <span class="event-date">2074—2075 / S.H.I.</span>
+            <h3>Возобновление и доработка</h3>
           </div>
 
           <div class="event-body">
             <p>
-              В конце 2075 года объект обнаружила техническая группа
-              Svarog Heavy Industries. Экспедиция проводила
-              инвентаризацию уцелевших промышленных площадок и
-              оборудования, когда в одном из изолированных цехов нашла
-              Vesper на законсервированной сборочной линии. При
-              изолированной диагностике инженеры Svarog проверили
-              состояние нейронного ядра, отключили остаточные внешние
-              каналы SF и восстановили базовые системы питания и
-              управления.
+              В 2074 году Svarog Heavy Industries вернулась к архивному
+              проекту. При пересмотре старых программ инженеры S.H.I.
+              подняли документацию Vesper, обнаружили законсервированный
+              прототип и после изолированной диагностики подтвердили:
+              нейронное ядро, корпус и основные боевые системы
+              сохранились и пригодны к завершению работ. В 2074—2075 годах
+              разработка была официально возобновлена.
             </p>
 
             <p>
-              Кукла является продуктом Sangvis Ferri, однако Svarog Heavy
-              Industries не собиралась раскрывать это обстоятельство:
-              работу над куклой и все данные о ней — как для общего
-              доступа, так и для личного состава Svarog, не имеющего
-              соответствующего допуска, — назвали Object 8509. Во всех
-              официальных документах кукла фигурирует именно под этим
-              наименованием.
+              Работы над куклой и все данные о ней закрыли для общего
+              доступа и для личного состава Svarog, не имеющего
+              соответствующего допуска, под официальным наименованием
+              Object 8509. Во всех служебных документах кукла фигурирует
+              именно под этим наименованием.
             </p>
 
             <p>
               Диагностика подтвердила, что исходное ядро Vesper
-              сохранило большую часть личности, боевых навыков и
-              заложенных Sangvis Ferri функций, но финальная конфигурация
-              модели так и не была завершена. Вместо списания редкой
-              машины Svarog приняла решение использовать её как основу
-              для программы доработки.
+              сохранило большую часть заложенных при создании функций,
+              а финальная конфигурация модели так и не была завершена
+              в 2060-е годы. Поэтому вместо создания новой машины с нуля
+              Svarog довела до готовности собственный опытный образец.
             </p>
 
             <p>
-              В ходе модернизации ей установили новые средства
+              В ходе возобновлённой программы ей завершили настройку
+              протоколов подчинения, таблиц приоритетов и прав доступа
+              к командному модулю, а также установили новые средства
               диагностики, защищённые интерфейсы связи и обновлённые
               элементы энергоснабжения. Система обмена данными была
-              адаптирована для совместимости с современными сетями,
-              а доступ к устаревшим узлам SF ограничен изолированными
-              контурами безопасности.
+              адаптирована для совместимости с современными сетями.
             </p>
 
             <p>
               Изменения не заменили её нейронное ядро и не стёрли
               накопленные данные: цель Svarog состояла в том, чтобы
-              сделать уникальную SF-платформу безопасной, устойчивой
-              и пригодной к службе в современных условиях.
+              завершить собственный проект и сделать уникальную
+              платформу безопасной, устойчивой и пригодной к службе
+              в современных условиях.
             </p>
           </div>
         </article>
@@ -2213,7 +2219,7 @@
 
             <p>
               Испытания должны были показать, насколько надёжно
-              доработанная SF-архитектура работает в настоящих
+              возобновлённая архитектура Vesper работает в настоящих
               операциях, при перемене условий связи, контакте с разными
               подразделениями и длительной автономной работе.
             </p>
@@ -2230,7 +2236,7 @@
 
             <p>
               Для самой Vesper эта программа стала первой полноценной
-              службой: вместо незавершённого заводского предназначения
+              службой: вместо незавершённого архивного предназначения
               она получила конкретную роль и возможность самостоятельно
               определить, какой будет её дальнейшая жизнь.
             </p>
@@ -2254,11 +2260,11 @@
             </p>
 
             <p>
-              С этого момента Vesper остаётся редкой связью между двумя
-              эпохами: она по-прежнему является куклой Sangvis Ferri,
-              однако её корпус, системы обеспечения и условия службы
-              сформированы программой Svarog. На ELMO её задача состоит
-              в том, чтобы доказать ценность собственной доработанной
+              С этого момента Vesper остаётся проектом Svarog Heavy
+              Industries, доведённым до службы спустя десятилетие после
+              консервации: её корпус, системы обеспечения и условия
+              службы сформированы программой S.H.I. На ELMO её задача
+              состоит в том, чтобы доказать ценность возобновлённой
               платформы в реальных операциях и найти своё место среди
               нового подразделения.
             </p>
@@ -2271,7 +2277,7 @@
   <footer>
     <div class="wrap footer-inner">
       <span><strong>VESPER</strong> / DSB-8509-EX</span>
-      <span>SANGVIS FERRI × S.H.I.</span>
+      <span>Svarog HEAVY INDUSTRIES / S.H.I.</span>
       <a class="back-top" href="#top">НАВЕРХ ↑</a>
     </div>
   </footer>
@@ -2469,5 +2475,5 @@
       render();
     })();
   </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5b64a2a1f3e82bb',t:'MTc5NDgyOTk0OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5b64a2a1f3e82bb',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5b7085d6e9da9d3',t:'MTc5NDgzNzczOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5b7085d6e9da9d3',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61969585da556f6',t:'MTc5NTg2OTMxNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61969585da556f6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5b64a2a1f3e82bb',t:'MTc5NDgyOTk0OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5b64a2a1f3e82bb',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5b7085d6e9da9d3',t:'MTc5NDgzNzczOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5b7085d6e9da9d3',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a620131defef2e10',t:'MTc5NTkzOTE4NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a620131defef2e10',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
